@@ -1,0 +1,184 @@
+.fpage{
+background-image: url(./img/photo\ 1.jpg);
+width: 100%;
+height: 100vh;
+margin: 0px;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+
+.fpage{
+    text-align: center;
+    color: white;
+}
+.fpage h2{
+    padding-top: 266px;
+}
+.fpage h1{
+    padding-top: 1px;
+}
+.fpage button{
+    padding: 6px;
+    font-size: 15px;
+    background-color: burlywood;
+    border: 2x solid white;
+    border-radius: 7px;
+    cursor: pointer;
+    color: black;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+}
+.s1img{
+    width: 40%;
+    float: left;
+}
+.s1img img{
+    width: 100%;
+}
+.s1content{
+    width: 55%;
+    float: right;
+}
+.s1content p{
+    color: gray;
+    float: right;
+}
+.clr{
+    clear: both;
+}
+.s2img{
+     width: 40%;
+    float: right;
+}
+.s2img img{
+    margin-top: 200px;
+    width: 100%;
+}
+.s2content h2{
+    margin-top: 250px;
+     width: 55%;
+    float: left;
+}
+.s2content p{
+    color: gray;
+     width: 55%;
+    float: left;
+}
+.headercontent{
+    margin-top: 160px;
+}
+.headercontent h2{
+text-align: center;
+}
+.headercontent h3{
+    color: gray;
+    text-align: center;
+}
+.baking .items .img1{
+    width: 26.33%;
+    margin-top: 25px;
+    margin-left: 140px;
+    display: inline-block;
+    text-align: center;
+}
+.baking .items .img1 h3{
+    color: gray;
+}
+.baking .items .img1 img{
+    width: 100%;
+}
+.baking .items .img2{
+    width: 26.33%;
+    margin-top: 25px;
+    margin-left: 30px;
+    display: inline-block;
+    text-align: center;
+}
+.baking .items .img2 h3{
+    color: gray;
+}
+.baking .items .img2 img{
+    width: 100%;
+}
+.baking .items .img3{
+    width: 26.33%;
+    margin-top: 25px;
+    margin-left: 25px;
+    display: inline-block;
+    text-align: center;
+}
+.baking .items .img3 h3{
+    color: gray;
+}
+.baking .items .img3 img{
+    width: 100%;
+}
+.items{
+    margin-top: 30px;
+}
+.map{
+    float: right;
+}
+.mapcontent{
+    margin-top: 3px;
+   text-align: justify;
+}
+.mapcontent h3{
+    color: gray;
+}
+.mapcontent p{
+color: gray;
+margin-top: 10px;
+margin-right: 10px;
+}
+.mapcontent li{
+    color: gray;
+}
+.clr{
+    clear: both;
+}
+.soonofend{
+    background-color: #403d38;
+    width: 100%;
+}
+.About-us{
+    width: 22.33%;
+    padding-top: 80px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+
+}
+.About-us h2{
+color: white;
+}
+.About-us p{
+color: #969696;
+}
+.soonofend .box{
+     width: 26.33%;
+    display: inline-block;
+    
+}
+
+.box h2{
+    color: white;
+}
+.box li{
+    color: #969696;
+}
+.content3{
+    width: 22.33%;
+    padding-top: 80px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+.content3 h2{
+color: black;
+}
+.content3 li{
+    color: #969696;
+}
